@@ -6,4 +6,4 @@ print("Hello", name)
 print("Your lucky number is", number)
 print("Have a great day!")
 print("Hello, " + name)
-print("I am learning Python")
+
